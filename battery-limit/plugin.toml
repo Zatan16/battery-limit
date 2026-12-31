@@ -1,0 +1,29 @@
+id = "zayaan/battery-limit"
+name = "Battery Limit"
+version = "0.1.1"
+plugin_api = 49
+author = "zayaan"
+license = "MIT"
+icon = "battery-charging"
+description = "Set the HP battery charge limit from a panel with a single pkexec authentication."
+dependencies = ["pkexec", "bash", "battery-limit"]
+tags = ["panel", "bar", "system", "utility"]
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
+
+[[service]]
+id = "service"
+entry = "service.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 560
+height = 440
+placement = "floating"
+position = "center"
+layer = "follow"
+keyboard_focus = "exclusive"
+dismiss_on_outside_click = true

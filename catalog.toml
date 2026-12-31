@@ -1,0 +1,12 @@
+[[plugin]]
+id = "zayaan/battery-limit"
+name = "Battery Limit"
+version = "0.1.1"
+plugin_api = 49
+author = "zayaan"
+license = "MIT"
+deprecated = false
+icon = "battery-charging"
+description = "Set the HP battery charge limit from a panel with a single pkexec authentication."
+dependencies = ["pkexec", "bash", "battery-limit"]
+tags = ["panel", "bar", "system", "utility"]
